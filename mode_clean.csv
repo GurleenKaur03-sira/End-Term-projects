@@ -1,0 +1,43 @@
+mode_id,mode,deaths,year,mode_short
+MOT1,Truck/Lorry,25108,2017,Truck/Lorry
+MOT10,Bicycle,1785,2017,Bicycle
+MOT11,Hand Drawn Vehicle/Cycle Rickshaw,274,2017,Cycle rickshaw
+MOT12,Animal Drawn Vehicle,242,2017,Animal-drawn
+MOT13,Pedestrian,8659,2017,Pedestrian
+MOT14,Others,2097,2017,Others
+MOT2,Bus,10699,2017,Bus
+MOT3,SUV/Station Wagon/etc.,5671,2017,SUV/Station wagon
+MOT4,Car,20937,2017,Car
+MOT5,Jeep,5374,2017,Jeep
+MOT6,Tractor,5073,2017,Tractor
+MOT7,Three Wheeler/Auto Rickshaw,7107,2017,Three-wheeler/Auto
+MOT8,Two Wheeler,52359,2017,Two-wheeler
+MOT9,Other Motor Vehicles,4708,2017,Other motor vehicles
+MOT1,Truck/Lorry,24260,2018,Truck/Lorry
+MOT10,Bicycle,1614,2018,Bicycle
+MOT11,Hand Drawn Vehicle/Cycle Rickshaw,94,2018,Cycle rickshaw
+MOT12,Animal Drawn Vehicle,150,2018,Animal-drawn
+MOT13,Pedestrian,10482,2018,Pedestrian
+MOT14,Others,2572,2018,Others
+MOT2,Bus,10514,2018,Bus
+MOT3,SUV/Station Wagon/etc.,6359,2018,SUV/Station wagon
+MOT4,Car,21290,2018,Car
+MOT5,Jeep,4873,2018,Jeep
+MOT6,Tractor,4661,2018,Tractor
+MOT7,Three Wheeler/Auto Rickshaw,7276,2018,Three-wheeler/Auto
+MOT8,Two Wheeler,54610,2018,Two-wheeler
+MOT9,Other Motor Vehicles,4025,2018,Other motor vehicles
+MOT1,Truck/Lorry,22637,2019,Truck/Lorry
+MOT10,Bicycle,2000,2019,Bicycle
+MOT11,Hand Drawn Vehicle/Cycle Rickshaw,212,2019,Cycle rickshaw
+MOT12,Animal Drawn Vehicle,194,2019,Animal-drawn
+MOT13,Pedestrian,11961,2019,Pedestrian
+MOT14,Others,2700,2019,Others
+MOT2,Bus,9192,2019,Bus
+MOT3,SUV/Station Wagon/etc.,6188,2019,SUV/Station wagon
+MOT4,Car,21196,2019,Car
+MOT5,Jeep,3874,2019,Jeep
+MOT6,Tractor,4451,2019,Tractor
+MOT7,Three Wheeler/Auto Rickshaw,7282,2019,Three-wheeler/Auto
+MOT8,Two Wheeler,58747,2019,Two-wheeler
+MOT9,Other Motor Vehicles,4098,2019,Other motor vehicles
